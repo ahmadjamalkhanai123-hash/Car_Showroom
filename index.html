@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honda_Cars | Buy &amp; Sell Quality Cars</title>
+<meta name="description" content="Honda_Cars showroom — trusted dealership for buying and selling new and pre-owned cars. Certified inspections, fair prices, easy financing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚗</text></svg>">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Top Bar ===== -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-info">
+      <span>📞 <a href="tel:+10000000000">+1 (000) 000-0000</a></span>
+      <span>✉️ <a href="mailto:info@hondacars.com">info@hondacars.com</a></span>
+      <span class="hide-sm">📍 123 Motor Avenue, Metro City</span>
+    </div>
+    <div class="topbar-hours">Mon – Sat: 9:00 AM – 7:00 PM</div>
+  </div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="logo">Honda<span>_Cars</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#inventory">Inventory</a>
+      <a href="#sell">Sell Your Car</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contact" class="btn btn-primary">Get a Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero Slider ===== -->
+<section class="hero" id="home">
+  <div class="slider" id="heroSlider">
+
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1920&q=80')">
+      <div class="slide-overlay"></div>
+      <div class="container slide-content">
+        <p class="eyebrow">Welcome to Honda_Cars</p>
+        <h1>Find Your Perfect Car,<br>Backed by Trust</h1>
+        <p class="lead">New &amp; certified pre-owned vehicles, inspected and priced fairly — buying or selling made simple.</p>
+        <div class="hero-actions">
+          <a href="#inventory" class="btn btn-primary">Browse Inventory</a>
+          <a href="#sell" class="btn btn-outline">Sell Your Car</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1920&q=80')">
+      <div class="slide-overlay"></div>
+      <div class="container slide-content">
+        <p class="eyebrow">Certified Pre-Owned</p>
+        <h1>Every Car, Fully Inspected<br>150-Point Checklist</h1>
+        <p class="lead">Drive away with confidence. Every vehicle in our showroom passes a rigorous quality inspection.</p>
+        <div class="hero-actions">
+          <a href="#inventory" class="btn btn-primary">View Cars</a>
+          <a href="#about" class="btn btn-outline">Why Choose Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1920&q=80')">
+      <div class="slide-overlay"></div>
+      <div class="container slide-content">
+        <p class="eyebrow">Sell With Ease</p>
+        <h1>Get the Best Value<br>for Your Car Today</h1>
+        <p class="lead">Free valuation, instant offer, and same-day payment. Selling your car has never been this easy.</p>
+        <div class="hero-actions">
+          <a href="#sell" class="btn btn-primary">Get Free Valuation</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="slider-arrow prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+  <button class="slider-arrow next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<!-- ===== Stats ===== -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat">
+      <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+      <p>Years in Business</p>
+    </div>
+    <div class="stat">
+      <span class="stat-number" data-count="4200">0</span><span class="stat-suffix">+</span>
+      <p>Cars Sold</p>
+    </div>
+    <div class="stat">
+      <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+      <p>Happy Customers</p>
+    </div>
+    <div class="stat">
+      <span class="stat-number" data-count="12">0</span><span class="stat-suffix">+</span>
+      <p>Certified Technicians</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Inventory ===== -->
+<section class="section" id="inventory">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow center">Our Inventory</p>
+      <h2>Featured Vehicles</h2>
+      <p class="section-sub">A hand-picked selection of quality new and pre-owned cars, ready for a test drive.</p>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="new">New</button>
+      <button class="filter-btn" data-filter="used">Pre-Owned</button>
+      <button class="filter-btn" data-filter="suv">SUV</button>
+      <button class="filter-btn" data-filter="sedan">Sedan</button>
+    </div>
+
+    <div class="car-grid" id="carGrid">
+
+      <article class="car-card" data-cat="new sedan">
+        <span class="badge badge-new">New</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda Accord Touring</h3>
+          <p class="car-price">$34,900</p>
+          <ul class="car-specs">
+            <li>📅 2026</li>
+            <li>⛽ Hybrid</li>
+            <li>⚙️ Automatic</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="used suv">
+        <span class="badge badge-used">Certified Pre-Owned</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda CR-V EX-L</h3>
+          <p class="car-price">$27,450</p>
+          <ul class="car-specs">
+            <li>📅 2023</li>
+            <li>🛣️ 18,200 mi</li>
+            <li>⚙️ Automatic</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="new suv">
+        <span class="badge badge-new">New</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda Pilot Elite</h3>
+          <p class="car-price">$43,200</p>
+          <ul class="car-specs">
+            <li>📅 2026</li>
+            <li>⛽ Gasoline</li>
+            <li>⚙️ Automatic</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="used sedan">
+        <span class="badge badge-used">Certified Pre-Owned</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1541348263662-e068662d82af?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda Civic Sport</h3>
+          <p class="car-price">$19,980</p>
+          <ul class="car-specs">
+            <li>📅 2022</li>
+            <li>🛣️ 24,600 mi</li>
+            <li>⚙️ CVT</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="new sedan">
+        <span class="badge badge-new">New</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda Civic Si</h3>
+          <p class="car-price">$29,300</p>
+          <ul class="car-specs">
+            <li>📅 2026</li>
+            <li>⛽ Gasoline</li>
+            <li>⚙️ Manual</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+      <article class="car-card" data-cat="used suv">
+        <span class="badge badge-used">Certified Pre-Owned</span>
+        <div class="car-img" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="car-body">
+          <h3>Honda HR-V EX</h3>
+          <p class="car-price">$23,150</p>
+          <ul class="car-specs">
+            <li>📅 2023</li>
+            <li>🛣️ 15,900 mi</li>
+            <li>⚙️ CVT</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">View Details</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="center-cta">
+      <a href="#contact" class="btn btn-dark">View Full Inventory</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why Choose Us ===== -->
+<section class="section section-alt" id="about">
+  <div class="container about-grid">
+    <div class="about-media">
+      <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1000&q=80" alt="Honda_Cars showroom interior">
+      <div class="about-badge">
+        <strong>15+</strong>
+        <span>Years of Trust</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="eyebrow">Why Choose Honda_Cars</p>
+      <h2>Driven by Honesty, Built on Trust</h2>
+      <p class="section-sub">We've helped thousands of customers buy and sell cars with total transparency — no hidden fees, no pressure, just honest guidance from real car people.</p>
+
+      <div class="feature-list">
+        <div class="feature">
+          <div class="feature-icon">🛡️</div>
+          <div>
+            <h4>150-Point Inspection</h4>
+            <p>Every vehicle is thoroughly checked before it reaches our showroom floor.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💳</div>
+          <div>
+            <h4>Flexible Financing</h4>
+            <p>Competitive rates and plans tailored to fit your budget.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔄</div>
+          <div>
+            <h4>Easy Trade-In</h4>
+            <p>Trade your current car and roll the value straight into your next one.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">✅</div>
+          <div>
+            <h4>Warranty Included</h4>
+            <p>Peace of mind with every certified pre-owned purchase.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Sell Your Car ===== -->
+<section class="section sell-section" id="sell">
+  <div class="container sell-grid">
+    <div class="sell-content">
+      <p class="eyebrow">Sell Your Car</p>
+      <h2>Get a Fair Offer in 3 Simple Steps</h2>
+      <p class="section-sub">Skip the hassle of private listings and endless calls. We make selling your car quick, safe, and rewarding.</p>
+
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <h4>Tell Us About Your Car</h4>
+            <p>Share basic details — make, model, year, and condition.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <h4>Get a Free Valuation</h4>
+            <p>Our experts assess your car and give you a fair market offer.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <h4>Get Paid Same Day</h4>
+            <p>Accept the offer, sign the paperwork, and get paid — it's that simple.</p>
+          </div>
+        </li>
+      </ol>
+
+      <a href="#contact" class="btn btn-primary">Get My Free Valuation</a>
+    </div>
+    <div class="sell-media">
+      <img src="https://images.unsplash.com/photo-1580414057403-c5f451f30e1c?auto=format&fit=crop&w=1000&q=80" alt="Handing over car keys after a sale">
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow center">Our Services</p>
+      <h2>Everything You Need, Under One Roof</h2>
+      <p class="section-sub">From your first test drive to years of aftercare, we're with you every mile.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🚘</div>
+        <h4>New &amp; Used Sales</h4>
+        <p>A curated range of new and certified pre-owned vehicles for every budget.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💰</div>
+        <h4>Sell / Trade-In</h4>
+        <p>Fast, fair valuations whether you're selling outright or trading up.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏦</div>
+        <h4>Financing &amp; Leasing</h4>
+        <p>Flexible plans with trusted lending partners and quick approvals.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h4>Service &amp; Maintenance</h4>
+        <p>Genuine parts and certified technicians to keep your car running strong.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📋</div>
+        <h4>Vehicle Inspection</h4>
+        <p>Independent 150-point inspection reports for total peace of mind.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🛡️</div>
+        <h4>Extended Warranty</h4>
+        <p>Optional coverage plans to protect your investment long after purchase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow center">Showroom Gallery</p>
+      <h2>A Closer Look at Honda_Cars</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item large" style="background-image:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80')"></div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="gallery-item large" style="background-image:url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow center">Testimonials</p>
+      <h2>What Our Customers Say</h2>
+    </div>
+
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial active">
+        <p class="quote">"Selling my old car was so much easier than I expected. Got a fair offer and cash the same day. Highly recommend Honda_Cars!"</p>
+        <div class="author">
+          <div class="avatar">SM</div>
+          <div>
+            <strong>Sarah Mitchell</strong>
+            <span>Sold a Honda CR-V</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p class="quote">"Transparent pricing, no pushy sales tactics, and the car was exactly as described. Best dealership experience I've had."</p>
+        <div class="author">
+          <div class="avatar">DK</div>
+          <div>
+            <strong>David Khan</strong>
+            <span>Bought a Honda Accord</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p class="quote">"The financing team worked hard to get me a great rate. I drove home the same afternoon in my new Civic!"</p>
+        <div class="author">
+          <div class="avatar">RP</div>
+          <div>
+            <strong>Riya Patel</strong>
+            <span>Bought a Honda Civic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-dots" id="testimonialDots"></div>
+  </div>
+</section>
+
+<!-- ===== CTA Banner ===== -->
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <div>
+      <h2>Ready to Find Your Next Car?</h2>
+      <p>Visit our showroom today or book a free consultation online.</p>
+    </div>
+    <a href="#contact" class="btn btn-light">Book a Visit</a>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <p class="eyebrow">Get In Touch</p>
+      <h2>Visit Our Showroom</h2>
+      <p class="section-sub">Have a question about buying or selling a car? Our team is happy to help.</p>
+
+      <ul class="info-list">
+        <li>📍 <span>123 Motor Avenue, Metro City, ST 00000</span></li>
+        <li>📞 <span><a href="tel:+10000000000">+1 (000) 000-0000</a></span></li>
+        <li>✉️ <span><a href="mailto:info@hondacars.com">info@hondacars.com</a></span></li>
+        <li>🕘 <span>Mon – Sat: 9:00 AM – 7:00 PM | Sun: Closed</span></li>
+      </ul>
+
+      <div class="map-wrap">
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=900&q=80" alt="Map location of Honda_Cars showroom">
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <h3>Send Us a Message</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+1 (000) 000-0000">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-group">
+        <label for="subject">I'm interested in</label>
+        <select id="subject" name="subject">
+          <option>Buying a car</option>
+          <option>Selling my car</option>
+          <option>Trade-in</option>
+          <option>Financing</option>
+          <option>Service &amp; maintenance</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us more..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="#home" class="logo footer-logo">Honda<span>_Cars</span></a>
+      <p>Your trusted partner for buying and selling quality cars since 2011.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#inventory">Inventory</a>
+      <a href="#sell">Sell Your Car</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">Financing &amp; Leasing</a>
+      <a href="#services">Trade-In</a>
+      <a href="#services">Maintenance</a>
+      <a href="#services">Extended Warranty</a>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Get the latest arrivals and offers straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email" required>
+        <button type="submit" class="btn btn-primary">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Honda_Cars. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
